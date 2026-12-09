@@ -1,0 +1,108 @@
+{
+    "test_name": "Groq Post-Fix Verification",
+    "total_tickets_tested": 20,
+    "successful_responses": 20,
+    "failed_responses": 0,
+    "ticket_results": [
+        {
+            "ticket_id": 1,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 2,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 3,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 4,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 5,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 6,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 7,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 8,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 9,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 10,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 11,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 12,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 13,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 14,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 15,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 16,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 17,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 18,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 19,
+            "status": "success",
+            "error": null
+        },
+        {
+            "ticket_id": 20,
+            "status": "success",
+            "error": null
+        }
+    ]
+}
